@@ -1,0 +1,17 @@
+{
+  "steam_root": "C:\\Program Files (x86)\\Steam",
+  "log_dir": "logs",
+  "backup_dir": "backups",
+  "targets": [
+    {
+      "name": "wuwa",
+      "app_id": 3513350,
+      "acf_path": "H:\\SteamLibrary\\steamapps\\appmanifest_3513350.acf",
+      "game_root": "E:\\Games\\Wuthering Waves",
+      "launch_options": "\"{game_root}\\Wuthering Waves Game\\Wuthering Waves.exe\" %command%",
+      "depot_ids": [
+        3513351
+      ]
+    }
+  ]
+}
